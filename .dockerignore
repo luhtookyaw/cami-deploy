@@ -1,0 +1,13 @@
+.git
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+cm-env/
+.venv/
+venv/
+
+.env
+*.log
